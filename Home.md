@@ -6,6 +6,7 @@
 
 Audio Stratus is a full stack application that is inspired by SoundCloud. It can be used to discover songs, artists, playlists, and more! Visit the [live link](https://audio-stratus.herokuapp.com/) to explore the website and play music.
 
+[API DOCUMENTATION](https://github.com/jcgilb/API-project/wiki/API-Routes)
 
 
 
