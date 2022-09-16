@@ -1,4 +1,5 @@
-The app will have the following features: 
+## The app will have the following features: 
+
 * Songs - create, read, update, and delete
 * Playlists - create, read, and delete
 
