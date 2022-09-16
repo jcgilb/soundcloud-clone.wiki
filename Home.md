@@ -8,7 +8,7 @@ Audio Stratus is a full stack application that is inspired by SoundCloud. It can
 
 ***
 
-[API DOCUMENTATION](https://github.com/jcgilb/API-project/wiki/API-Routes)
+[API DOCUMENTATION](https://github.com/jcgilb/API-project#api-documentation)
 
 Documentation of the API routes used to make requests to the database.
 
