@@ -1,5 +1,6 @@
 ## Pseudo code for the state of the Redux store: 
 ```js
+
 store = {
     Songs: {
         allSongs: {
@@ -14,73 +15,75 @@ store = {
                 updatedAt,
                 previewImage,
             },
-            orderedList: [...songId],
         },
-        singleSong: {
-            [songId]: {
+        currentSong: {
+            id,
+            userId,
+            albumId,
+            title,
+            description,
+            url,
+            createdAt,
+            updatedAt,
+            previewImage,
+            Album: {
                 id,
-                userId,
-                albumId,
                 title,
-                description,
-                url,
-                createdAt,
-                updatedAt,
-                previewImage,
-                Artist: {
-                    id,
-                    username,
-                    previewImage
-                },
-                Album: {
-                    id,
-                    title,
-                    previewImage
-                },
+                previewImage
             },
         },
     },
-    Playlists: {
-        allPlaylists: {
-            [playlistId]: {
+
+    singleSong: {
+        [songId]: {
+            id,
+            userId,
+            albumId,
+            title,
+            description,
+            url,
+            createdAt,
+            updatedAt,
+            previewImage,
+            Artist: {
                 id,
-                userId,
-                name,
-                createdAt,
-                updatedAt,
-                previewImage,
+                username,
+                previewImage
             },
-            orderedList: [...songId],
-        },
-        singlePlaylist: {
-            [playlistId]: {
+            Album: {
                 id,
-                userId,
-                name,
-                createdAt,
-                updatedAt,
-                previewImage,
-                Songs: {
-                    id,
-                    userId,
-                    albumId,
-                    title,
-                    description,
-                    url,
-                    createdAt,
-                    updatedAt,
-                    previewImage,
-                }
+                title,
+                previewImage
             },
         },
-        playlistSong: {
-            [playlistSongId]: {
+    },
+    Comments: {
+        allComments: {
+            [commentId]: {
                 id,
-                playlistId,
                 songId,
+                userId,
+                body,
+                createdAt,
+                updatedAt,
             },
+
         },
+        singleComment: {
+            [commentId]: {
+                userId,
+                songId,
+                createdAt,
+                updatedAt,
+                body,
+            },
+            User: {
+                id,
+                username,
+            },
+        }
     }
 }
+
 ```
 
