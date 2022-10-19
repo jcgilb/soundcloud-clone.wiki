@@ -2,5 +2,7 @@
 
 * Songs - create, read, update, and delete
 * Comments - create, read, and delete
+* Likes - create, read, and delete
+* Number of Plays - read
 
-In addition to performing CRUD actions for songs and playlists, the app will have the functionality to continuously play music. 
+In addition to performing CRUD actions for songs, comments, and song stats, users will have the ability to continuously play music.
