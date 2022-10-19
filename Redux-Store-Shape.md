@@ -11,6 +11,7 @@ store = {
                 title,
                 description,
                 url,
+                numPlays,
                 createdAt,
                 updatedAt,
                 previewImage,
@@ -23,9 +24,15 @@ store = {
             title,
             description,
             url,
+            numPlays,
             createdAt,
             updatedAt,
             previewImage,
+            Artist: {
+                id,
+                username,
+                previewImage
+            },
             Album: {
                 id,
                 title,
@@ -42,6 +49,7 @@ store = {
             title,
             description,
             url,
+            numPlays,
             createdAt,
             updatedAt,
             previewImage,
@@ -65,12 +73,13 @@ store = {
                 userId,
                 body,
                 createdAt,
-                updatedAt,
+                updatedAt
             },
 
         },
         singleComment: {
             [commentId]: {
+                    id,
                 userId,
                 songId,
                 createdAt,
@@ -80,6 +89,7 @@ store = {
             User: {
                 id,
                 username,
+                previewImage
             },
         }
     }
