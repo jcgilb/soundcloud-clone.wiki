@@ -1,4 +1,4 @@
-![sc-logo-200](https://user-images.githubusercontent.com/106204127/190707497-3631cc4d-b566-41de-bc9a-c3491b98d009.jpg)
+![audio-stratus-logo](https://user-images.githubusercontent.com/106204127/197435828-00d215c0-d582-48f5-9b04-97b130bfd6ca.png)
 # Audio Stratus
 
 ***
